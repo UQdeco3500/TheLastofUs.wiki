@@ -1,7 +1,10 @@
 # 1.0 Design Process
 
 ## 1.1 Problem Statement
-Based on our contextual inquiry, our problem statement is how we might design a smart mirror to enhance the shopping experience. The Smart Mirror Project must develop an intuitive, secure, and user-focused platform that delivers personalised, accurate, and culturally sensitive fashion recommendations. Utilising advanced AR technology, it should provide shoppers with realistic virtual try-ons that reflect their unique body types and style preferences. The system needs to ensure data protection, facilitate seamless integration with personal devices, and promote body positivity and eco-conscious choices, all while being adaptable to real-time user feedback and the ever-changing fashion landscape.
+In today's digital age, shoppers want a shopping experience that understands their unique style and needs. They want to see and pick outfits that fit their personal style and the occasion. But with so many fashion choices, it's hard for them to imagine and decide what looks best. Also, they want their choices to work both online and in the store. Plus, they want to make eco-friendly choices. 
+
+_How might we simplify and enhance the shopping experience to help users confidently make personalized and sustainable fashion decisions?_
+
 
 ## 1.2 Design Requirements
 According to our contextual inquiry, we have discovered six crucial groups of design requirements that must be met to ensure a successful outcome.
