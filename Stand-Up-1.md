@@ -7,12 +7,9 @@ The following part provides an overview of the current status of the project, hi
 After the presentation, we did a lot of thinking and brainstorming, which led to considerable changes to our initial proposal. Our project was at first envisioned as a smart mirror for college students; however, it has now expanded to include both a smart mirror and a companion application that have been developed specifically for fashion retailers and brands. This makeover intends to alleviate decision fatigue experienced when shopping, improve community participation, and provide convenience for those who are always on the move. This significant change in course was brought about by the insightful feedback of our instructors as well as that of our classmates and by careful introspection on our part.
 
 ## Efforts Made in the Field of Primary Research
-Our preliminary study consisted of the following steps:
+Our preliminary study consisted of the following step:
 
-**Interviews with Users:** We conducted interviews with both end-users, also known as shoppers, and intermediates, also known as fashion brands and fashion students. The first sort of interview was with end-users, and the second type was with intermediaries.
-
-
-**Survey:** We decided to conduct a survey in order to acquire thorough insights into the beliefs and requirements of our users. This allowed us to reach a larger audience. This survey investigated the current problems that users were encountering, and the ideas that were obtained from the interviews drove our solution, which was then developed.
+**Interviews with Users:** We spoke with both end-users, who are shoppers, and intermediates, who are fashion brands and fashion students, in a series of interviews. Through these interviews, we were able to determine the challenge that is currently being encountered by users, as well as what the potential solutions to this challenge are and whether or not fashion businesses are eager to improve the user experience within their stores.
 
 ## Secondary Research With an Exploratory Purpose
 In the interest of gaining a more in-depth comprehension, we embarked on a comprehensive study project that investigated the world of smart mirrors and the several ways in which they might be utilized. In this study, we took inspiration from two important scholarly papers:
