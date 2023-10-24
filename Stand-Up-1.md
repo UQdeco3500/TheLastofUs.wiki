@@ -9,23 +9,25 @@ After the presentation, we did a lot of thinking and brainstorming, which led to
 ## Efforts Made in the Field of Primary Research
 Our preliminary study consisted of the following step:
 
-**Interviews with Users:** We spoke with both end-users, who are shoppers, and intermediates, who are fashion brands and fashion students, in a series of interviews. Through these interviews, we were able to determine the challenge that is currently being encountered by users, as well as what the potential solutions to this challenge are and whether or not fashion businesses are eager to improve the user experience within their stores.
+### **Interviews with Users:** 
+We spoke with both end-users, who are shoppers, and intermediates, who are fashion brands and fashion students, in a series of interviews. Through these interviews, we were able to determine the challenge that is currently being encountered by users, as well as what the potential solutions to this challenge are and whether or not fashion businesses are eager to improve the user experience within their stores.
 
 ## Secondary Research With an Exploratory Purpose
 In the interest of gaining a more in-depth comprehension, we embarked on a comprehensive study project that investigated the world of smart mirrors and the several ways in which they might be utilized. In this study, we took inspiration from two important scholarly papers:
 
-**1. In the "Paper 1":**
+### **1. In the "Paper 1":**
 * Titled simply "A Study Based on Advancements in Smart Mirror Technology"
 * Dongare, A., Devale, I., Dabadge, A., Bachute, S., and Bhingarkar, S. are the authors of this work.
 * The purpose of this article is to elaborate on the development of smart mirror technology while highlighting the essential part played by Raspberry Pi in the creation of smarter daily products. In addition to this, it explores the many different uses that smart mirrors might have, particularly in the fashion business.
 
 
 
-**2. In "Paper 2":**
+### **2. In "Paper 2":**
 * Under the title "Smart Mirror Fashion Technology for the Retail Chain Transformation"
 * Ogunjimi, A., Rahman, M., Islam, N., and Hasan, R. are the authors of this study.
 * This study focuses on the potential of smart mirror fashion technology, often known as SMFT, to improve customer experience in conventional clothes retail chains. It does this by presenting an innovative framework that merges SMFT with traditional in-store procedures, which results in improved service delivery and increased customer satisfaction.
 
+### Article:
 In addition, an **insightful piece written by Peckham (2019)** discussed LG's smart mirror. This mirror is well-known for its body-scanning capacity, which allows it to recommend apparel, as well as other advantages, such as making it easier to take selfies and showing information that is pertinent to the user. This actual-life illustration serves as a rich source of motivation for me.
 
 
