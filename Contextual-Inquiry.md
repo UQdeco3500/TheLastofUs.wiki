@@ -13,11 +13,11 @@ In this report, we've gathered and grouped together data from interviews and sur
 
 **:Findings from Interviews with various shoppers**
 
-[image]
+[image 1]
 
 **:Findings from Interviews with various Fashion Brands/ Designers**
 
-[image]
+[image 2]
 
 ### 1.2.2 Research Findings:  Secondary Research (Scholarly Articles, Research into Existing Technologies)
 To gain a better understanding, we conducted secondary research to determine if there were any previous studies in our area of interest. Our goal was to gain insights and identify opportunities for improvement from past efforts, which would help us in creating design requirements.
