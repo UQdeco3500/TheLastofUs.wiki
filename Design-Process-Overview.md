@@ -9,11 +9,11 @@ Link to the prototype, and instructions for how to deploy and use it.
 <img width="485px" height="700px" alt="poster 1" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/ee6ae856-5f3d-4f37-8ab1-87bf82bfe8a2.jpg">
 <img width="485px" height="700px" alt="poster 2" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/61cf14ad-1d66-438a-97ad-3b985948ae53.jpg">
 
-[image 2- Poster]
+
 
 # Design Process Overview
 
-The fashion and shopping world presents a two-pronged challenge: firstly, consumers often find it tedious to try on multiple outfits in-store, leading to dissatisfaction and reduced impulse buying. Secondly, many individuals find it challenging to select outfits that suit their style, especially when they are unaware of what clothes they currently have in their wardrobe. The Smart Mirror Companion App addresses these challenges by integrating technology into the shopping experience, making it more interactive, efficient, and personalised.
+The fashion and shopping world presents a two-pronged challenge: firstly, consumers often find it tedious to try on multiple outfits in-store, leading to dissatisfaction and reduced impulse buying. Secondly, many individuals find it challenging to select outfits that suit their style, especially when they are unaware of what clothes they currently have in their wardrobe. The Smart Mirror Companion App addresses these challenges by integrating technology into the shopping experience, making it more interactive, efficient, and personalized.
 
 ## Process
 ### Initial Conceptualization:
