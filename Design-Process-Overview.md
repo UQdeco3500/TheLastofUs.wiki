@@ -27,7 +27,7 @@ Opportunity Exploration: The idea of a smart mirror emerged as a potential solut
 Contextual Inquiry: Conducted interviews and reviewed academic articles to comprehend the existing pain points in the shopping process.
 Feedback Loop: Initial idea was to integrate the mirror with a user's wardrobe for personalized outfit recommendations.
 
-Link to early Design Interview Transcript/insight:
+[Link to early Design Interview Transcripts](https://docs.google.com/spreadsheets/d/1uPHJPxWWi-kYtOpopdWs7Q68bxjziiuEkfYZEtULky8/edit#gid=611070374)
 
 [Design Proposal Wiki ](https://github.com/UQdeco3500/TheLastofUs/wiki/Project-Presentation)
 
@@ -51,14 +51,18 @@ Iterative Design: Multiple prototypes were designed, tested, and refined to ensu
 
 
 ### Testing and Iteration:
-User Testing: Real-world testing of the prototypes provided insights into areas of improvement.
-Iterative Refinement: Continuous feedback allowed for the refinement of the design, ensuring it catered to user needs and was in line with market demands.
-
-Link to User Testing document (if we have it)
+Our commitment to user-centric design and ongoing improvement is exemplified by our recent rollout of the "For You" page, which features customized style suggestions based on user data. Future improvements to our project, such as implementing virtual try-on and a shopping cart, hold great promise for enhancing the user experience with engagement, convenience, and a decreased return rate. These features, which are still in the conceptualization phase, will allow customers to browse more efficiently and learn more about items in depth.
 
 ### Limitations and Theory:
 **Limitations:** Like every design, there are always areas to improve. One limitation might be the potential hardware costs of the smart mirror, making it a significant investment for smaller retailers.
 
 **Relevant Theory:** Our design process was anchored in the principles of user-centered design. By prioritizing the user's needs, we were able to create a product that significantly improved their shopping experience. Additionally, we based our design on extensive research on Smart Mirror Fashion Technology (SMFT), which provided valuable insights on design implications and opportunities if smart mirrors were to be integrated into fashion environments.
+
+### References
+- https://stock.adobe.com/au/templates/tri-fold-brochure-layout/543301887
+- https://unsplash.com/photos/woman-in-black-and-white-stripe-long-sleeve-dress-b9BnOe42Tak
+- https://unsplash.com/photos/a-woman-sitting-on-a-wall-in-front-of-a-mirror-uND_3-XiDvU
+- https://unsplash.com/photos/woman-standing-selecting-clothes-knKm7u_7Ihw
+- https://unsplash.com/photos/a-woman-looking-at-her-reflection-in-a-mirror-mlZ63dzMMgU
 
 
