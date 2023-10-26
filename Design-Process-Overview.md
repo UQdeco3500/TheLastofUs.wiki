@@ -2,7 +2,13 @@
 
 Link to the prototype, and instructions for how to deploy and use it.
 
-[image 1- Brochure]
+<img width="700px" height="485px" alt="brochure 1" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/3e81eae2-e6ac-4bac-97a4-6b20662247a5.jpg">
+<img width="700px" height="485px" alt="brochure 2" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/97af64df-8991-4d30-ab0b-5d27854a178d.jpg">
+
+
+<img width="485px" height="700px" alt="poster 1" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/ee6ae856-5f3d-4f37-8ab1-87bf82bfe8a2.jpg">
+<img width="485px" height="700px" alt="poster 2" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/61cf14ad-1d66-438a-97ad-3b985948ae53.jpg">
+
 [image 2- Poster]
 
 # Design Process Overview
