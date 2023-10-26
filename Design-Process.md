@@ -35,12 +35,12 @@ Therefore, while our initial vision evolved, these changes were rooted in resear
 ## 1.4 How Our System Works
 We centred our efforts towards developing the app that complements the smart mirror. In accordance with the specifications we devised, we also established a prioritization matrix for our prototype as illustrated below.
 
-[image]
+[image 1]
 
 Based on the predefined details of our prototype, we created a diagram of the application's architecture.
 
 
-[image]
+[image 2]
 
 The Smart Mirror Companion App aims to augment the shopping experience by providing users with personalised fashion recommendations and the ability to virtually try-on outfits. The application's structure has been segmented into four primary categories: Initial Setup, Brand Page, Community, and Profile.
 ### **1. Initial Setup:**
@@ -114,7 +114,7 @@ The Smart Mirror Companion App encapsulates the essence of modern shopping by of
 
 ## 1.7 Scenarios and Storyboards
 
-[image]
+[image 3]
 
 Figure: Storyboard
 
