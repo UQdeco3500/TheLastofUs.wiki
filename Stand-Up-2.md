@@ -12,13 +12,13 @@ By carrying out a thorough survey, we were able to broaden our awareness of the 
 
 We came up with a number of different scenarios and storyboards so that the principles of the project could be represented graphically, ensuring it still aligns with our user values while identifying potential issues early.
 
-[Image]
+[Image 1]
 
 ### **3. Finalization of Design Requirements:** 
 
 We explained the criteria and features that would be included in our suggested design. We classified them according to the MoSCoW Matrix as "Must Haves," "Could Haves," "Should Haves," and "Won't Haves." Even though it was impossible to solve all of the concerns raised by users in the preliminary research, we made a deliberate attempt to address as many of their issues as we could.
 
-[Image]
+[Image 2]
 
 ### **4. Prototypes:** 
 
