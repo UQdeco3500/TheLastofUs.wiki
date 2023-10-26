@@ -11,7 +11,7 @@ We conducted a mid-week project presentation to update our tutors, lecturers and
 Feel free to review the presentation to get an in-depth understanding of our project's journey and goals.
 
 ### Presentation Slides
-![PresentationSlide1]("C:\Users\91877\Downloads\The Last of Us_DesignProposal (1)\1698292906021-b0338070-4bf6-41d1-af82-db5999e5275e_4.png")
+<img alt="PresentationSlide1" src="C:\Users\91877\Downloads\The Last of Us_DesignProposal (1)\1698292906021-b0338070-4bf6-41d1-af82-db5999e5275e_4.png")
 
 ### **Script**
 
