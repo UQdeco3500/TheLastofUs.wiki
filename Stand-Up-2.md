@@ -24,7 +24,7 @@ We explained the criteria and features that would be included in our suggested d
 
 At this stage, one of the primary focuses was on making progress toward medium and high-fidelity prototypes. In addition to this, we focused on improving the interaction flow that was contained within the prototype. An early working prototype of the companion app was developed, and it includes basic features like registration, scanning and suggestions for outfits based on the occasion.
 
-[Image]
+[Image 3]
 
 ### **5. Documentation:** 
 
