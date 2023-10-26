@@ -2,6 +2,9 @@
 
 Link to the prototype, and instructions for how to deploy and use it.
 
+[image 1- Brochure]
+[image 2- Poster]
+
 # Design Process Overview
 
 The fashion and shopping world presents a two-pronged challenge: firstly, consumers often find it tedious to try on multiple outfits in-store, leading to dissatisfaction and reduced impulse buying. Secondly, many individuals find it challenging to select outfits that suit their style, especially when they are unaware of what clothes they currently have in their wardrobe. The Smart Mirror Companion App addresses these challenges by integrating technology into the shopping experience, making it more interactive, efficient, and personalised.
