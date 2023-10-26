@@ -13,13 +13,13 @@ In this report, we've gathered and grouped together data from interviews and sur
 
 **:Findings from Interviews with various shoppers**
 
-[image 1]
+<img alt="PresentationSlide1" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/Contextual%20Inquiry%20wiki%20image%201.jpeg">
 
 **:Findings from Interviews with various Fashion Brands/ Designers**
 
-[image 2]
+<img alt="PresentationSlide1" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/Contextual%20Inquiry%20Wiki%20Image2.jpeg">
 
-[image 3]
+<img alt="PresentationSlide1" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/Contextual%20Inquiry%20Wiki%20Image%203.jpeg">
 
 ### 1.2.2 Research Findings:  Secondary Research (Scholarly Articles, Research into Existing Technologies)
 To gain a better understanding, we conducted secondary research to determine if there were any previous studies in our area of interest. Our goal was to gain insights and identify opportunities for improvement from past efforts, which would help us in creating design requirements.
