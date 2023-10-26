@@ -22,8 +22,7 @@ The fashion and shopping world presents a two-pronged challenge: firstly, consum
 Problem Identification: Recognizing the tedious nature of traditional shopping and the challenge of outfit selection at home.
 Opportunity Exploration: The idea of a smart mirror emerged as a potential solution to seamlessly merge the virtual and physical shopping worlds.
 
-Link to Jeff’s Design Implication and Opportunities Document.
-
+[Design Implications and Opportunities referred](https://docs.google.com/document/d/1SbF4Q389IhPRoYuVsQzNEqxNbPNy__Vb5LCUPGNAbFA/edit#heading=h.1z4hx8n2mqq)
 ### Research and User Understanding:
 Contextual Inquiry: Conducted interviews and reviewed academic articles to comprehend the existing pain points in the shopping process.
 Feedback Loop: Initial idea was to integrate the mirror with a user's wardrobe for personalized outfit recommendations.
