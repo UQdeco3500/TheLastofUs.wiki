@@ -46,6 +46,11 @@ Iterative Design: Multiple prototypes were designed, tested, and refined to ensu
 [Link to Detailed Design Process](https://github.com/UQdeco3500/TheLastofUs/wiki/Design-Process)
 
 
+<img width="600px" height="500px" alt="High Fidelity Prototype without flow" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/High%20fid%20(1).png">
+
+<img width="600px" height="500px" alt="High Fidelity Prototype with flow" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/high%20Fid%20Prototype.png">
+
+
 ### Testing and Iteration:
 User Testing: Real-world testing of the prototypes provided insights into areas of improvement.
 Iterative Refinement: Continuous feedback allowed for the refinement of the design, ensuring it catered to user needs and was in line with market demands.
