@@ -12,9 +12,12 @@ Feel free to review the presentation to get an in-depth understanding of our pro
 
 ### Presentation Slides
 <img alt="PresentationSlide1" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/Slide1.png">
-<img alt="PresentationSlide1" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/Slide1.png">
-<img alt="PresentationSlide1" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/Slide1.png">
-<img alt="PresentationSlide1" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/Slide1.png">
+<img alt="PresentationSlide1" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/Slide2.png">
+<img alt="PresentationSlide1" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/Slide3.png">
+<img alt="PresentationSlide1" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/Slide4.png">
+<img alt="PresentationSlide1" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/Slide5.png">
+<img alt="PresentationSlide1" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/Slide6.png">
+<img alt="PresentationSlide1" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/Slide7.png">
 
 ### **Script**
 
