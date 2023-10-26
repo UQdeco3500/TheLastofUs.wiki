@@ -19,7 +19,7 @@ Feedback Loop: Initial idea was to integrate the mirror with a user's wardrobe f
 
 Link to early Design Interview Transcript/insight:
 
-Link to early Design Proposal Slide:
+[Design Proposal Wiki ](https://github.com/UQdeco3500/TheLastofUs/wiki/Project-Presentation)
 
 ### Ideation, Pivot, and Doing Contextual Enquiry Again:
 User and Tutor Feedback: Realized challenges with wardrobe integration – issues like laundry days affecting outfit recommendations, and potential high costs deterring users.
