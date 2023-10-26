@@ -9,7 +9,7 @@ We conducted a mid-week project presentation to update our tutors, lecturers and
 [Click here to access the Mid-Week Project Presentation](https://docs.google.com/presentation/d/1jBHeUMF_Nnp4PLpxX6E0ajKLGIjg8UAtMLpNv9fuoro/edit?usp=sharing )
 
 Feel free to review the presentation to get an in-depth understanding of our project's journey and goals.
-
+<img width= ""  alt="Presentation Slides" src="https://docs.google.com/presentation/d/1jBHeUMF_Nnp4PLpxX6E0ajKLGIjg8UAtMLpNv9fuoro/edit?copiedFromTrash#slide=id.g1e5e93b2b82_0_0">
 ### Presentation Slides
 [images]
 
