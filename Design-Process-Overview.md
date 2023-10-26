@@ -1,6 +1,8 @@
-[Link to Promotional Material](https://drive.google.com/drive/folders/1--McNHjNkxtkTqGkCAvURqhm55Q9A0Fl?usp=sharing)
+### [Link to Promotional Material](https://drive.google.com/drive/folders/1--McNHjNkxtkTqGkCAvURqhm55Q9A0Fl?usp=sharing)
 
 Link to the prototype, and instructions for how to deploy and use it.
+
+### [Link to Figma High Fidelity Functioning Prototype](https://www.figma.com/file/WKNbTyaDH15XB2dZWLdkyQ/High-End-3500?type=design&node-id=0-1&mode=design&t=R9MiXcXuBaWkzmuj-0)
 
 <img width="700px" height="485px" alt="brochure 1" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/3e81eae2-e6ac-4bac-97a4-6b20662247a5.jpg">
 <img width="700px" height="485px" alt="brochure 2" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/97af64df-8991-4d30-ab0b-5d27854a178d.jpg">
@@ -42,10 +44,6 @@ Iterative Design: Multiple prototypes were designed, tested, and refined to ensu
 
 
 [Link to Detailed Design Process](https://github.com/UQdeco3500/TheLastofUs/wiki/Design-Process)
-
-[Link to Figma High Fidelity Functioning Prototype](https://www.figma.com/file/WKNbTyaDH15XB2dZWLdkyQ/High-End-3500?type=design&node-id=0-1&mode=design&t=R9MiXcXuBaWkzmuj-0)
-
-Link to Working Prototype
 
 
 ### Testing and Iteration:
