@@ -58,6 +58,9 @@ Our commitment to user-centric design and ongoing improvement is exemplified by 
 
 **Relevant Theory:** Our design process was anchored in the principles of user-centered design. By prioritizing the user's needs, we were able to create a product that significantly improved their shopping experience. Additionally, we based our design on extensive research on Smart Mirror Fashion Technology (SMFT), which provided valuable insights on design implications and opportunities if smart mirrors were to be integrated into fashion environments.
 
+### Roles and Responsibilities 
+
+
 ### References
 - https://stock.adobe.com/au/templates/tri-fold-brochure-layout/543301887
 - https://unsplash.com/photos/woman-in-black-and-white-stripe-long-sleeve-dress-b9BnOe42Tak
