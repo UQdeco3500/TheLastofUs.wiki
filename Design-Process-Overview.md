@@ -1,6 +1,6 @@
 ### [Link to Promotional Material](https://drive.google.com/drive/folders/1--McNHjNkxtkTqGkCAvURqhm55Q9A0Fl?usp=sharing)
 
-Link to the prototype, and instructions for how to deploy and use it.
+APK 
 
 ### [Link to Figma High Fidelity Functioning Prototype](https://www.figma.com/file/WKNbTyaDH15XB2dZWLdkyQ/High-End-3500?type=design&node-id=0-1&mode=design&t=R9MiXcXuBaWkzmuj-0)
 
@@ -59,6 +59,16 @@ Our commitment to user-centric design and ongoing improvement is exemplified by 
 **Relevant Theory:** Our design process was anchored in the principles of user-centered design. By prioritizing the user's needs, we were able to create a product that significantly improved their shopping experience. Additionally, we based our design on extensive research on Smart Mirror Fashion Technology (SMFT), which provided valuable insights on design implications and opportunities if smart mirrors were to be integrated into fashion environments.
 
 ### Roles and Responsibilities 
+* **Research, Analysis, and Documentation:** Manvi and Ibnu led this critical aspect, ensuring comprehensive research and effective documentation.
+* **Design Process Establishment:** Manvi and Ibnu collaboratively defined the design process, ensuring its coherence and effectiveness.
+* **Fidelity Diagrams and Storyboards:** Rohan and Jeff were responsible for creating low, medium and high fidelity diagrams and storyboards, translating ideas into visual representations and also building promotional material.
+* **Prototype Building:** Aryaman, assisted by Rohan's work, took the lead in building prototypes, transforming concepts into tangible solutions.
+* **User Testing and Evaluation:** Manvi and Aryaman collaborated to conduct user testing and evaluation, ensuring the project's alignment with user needs and expectations.
+
+
+
+
+
 
 
 ### References
