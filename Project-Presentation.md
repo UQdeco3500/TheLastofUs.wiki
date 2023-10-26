@@ -39,6 +39,16 @@ And it's not about pushing you to buy more clothes. It's about making the most o
 
 [Slide 4-6]
 
+Imagine a world where your clothing choices are not just random selections but strategic decisions aimed at boosting your confidence and success. Our concept is built on the idea that AI can be your personal fashion advisor, enhancing your self-assurance and academic performance. The heart of our concept is a Smart AI-Powered Mirror that serves as your fashion confidant, offering personalized clothing recommendations. These suggestions are not generic; they're based on your unique fashion preferences, your physique, current fashion trends, and your existing wardrobe collection
+Now, you might wonder, "What makes our approach unique?" Let's address this by looking at previous attempts in this field. We found that there are some solutions using augmented reality and artificial intelligence to provide try-on experiences for beauty and fashion products. Others use 3D body mapping and AI to enable users to virtually try on and compare clothing. However, these solutions are often fragmented and focus on one aspect of the fashion experience.
+
+Our approach is holistic. We're combining the best of augmented reality, artificial intelligence, and 3D body mapping into one solution. We're not just allowing you to try on beauty products or clothes virtually; we're creating a personal fashion advisor that considers your style, physique, the latest trends, and what you already have in your wardrobe. It's about making fashion choices smarter and more accessible.
+
+
+This project has a structured development plan. It's divided into five phases. In Phase 1, we dove deep into research, analyzing cultural and social norms, conducting user interviews, and researching ethical and sustainable fashion practices. In Phase 2, we crafted personas and ideated concepts to lay the foundation for our solution. 
+In Phase 3, we're working on design and prototyping, creating a mirror interface that's not only functional but visually appealing. We're developing algorithms to provide you with personalized fashion recommendations. And of course, we're building prototypes to ensure the technology works seamlessly.
+Finally, in Phase 5, our goal is to integrate sustainable fashion practices and tailor our mirror to respect cultural norms. Our vision isn't just about enhancing your confidence but also doing so ethically and sustainably.
+We're on a journey to bring you an AI-powered fashion advisor that will redefine how you choose your attire. We believe that confident dressing leads to confident living, and we're excited to be a part of this journey. Your support and feedback are crucial as we embark on this innovative path.
 ### References
 * https://unsplash.com/photos/tgANYv9U10Q
 * https://fr.freepik.com/vecteurs-libre/concept-brainstorming-pour-landing-page_5632227.htm
