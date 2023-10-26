@@ -1,6 +1,6 @@
 ### [Link to Promotional Material](https://drive.google.com/drive/folders/1--McNHjNkxtkTqGkCAvURqhm55Q9A0Fl?usp=sharing)
 
-APK 
+
 
 ### [Link to Figma High Fidelity Functioning Prototype](https://www.figma.com/file/WKNbTyaDH15XB2dZWLdkyQ/High-End-3500?type=design&node-id=0-1&mode=design&t=R9MiXcXuBaWkzmuj-0)
 
