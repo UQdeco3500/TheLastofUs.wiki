@@ -19,6 +19,8 @@ In this report, we've gathered and grouped together data from interviews and sur
 
 [image 2]
 
+[image 3]
+
 ### 1.2.2 Research Findings:  Secondary Research (Scholarly Articles, Research into Existing Technologies)
 To gain a better understanding, we conducted secondary research to determine if there were any previous studies in our area of interest. Our goal was to gain insights and identify opportunities for improvement from past efforts, which would help us in creating design requirements.
 
