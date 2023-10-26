@@ -1,11 +1,11 @@
 Welcome to the TheLastofUs Wiki!
 
- ### **[Link to Promotional Material](https://drive.google.com/drive/folders/1--McNHjNkxtkTqGkCAvURqhm55Q9A0Fl?usp=sharing)**
+### [Link to Promotional Material](https://drive.google.com/drive/folders/1--McNHjNkxtkTqGkCAvURqhm55Q9A0Fl?usp=sharing)
 
-### Prototype
-* ### [Figma High Fidelity Functioning Prototype](https://www.figma.com/file/WKNbTyaDH15XB2dZWLdkyQ/High-End-3500?type=design&node-id=0-1&mode=design&t=R9MiXcXuBaWkzmuj-0)
-* [Working Prototype]
-* [Instructions]
+### [Link to Aura(Smart Mirror Companion App) APK download](https://drive.google.com/drive/u/0/folders/1ExQXzsr_TH9e90kftRu3Uj0QqsDAQu7P)
+### [Instructions](https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/README.md)
+
+### [Link to Figma High Fidelity Functioning Prototype](https://www.figma.com/file/WKNbTyaDH15XB2dZWLdkyQ/High-End-3500?type=design&node-id=0-1&mode=design&t=R9MiXcXuBaWkzmuj-0)
 
 ## [Contextual Inquiry](https://github.com/UQdeco3500/TheLastofUs/wiki/Contextual-Inquiry)
 This page presents our journey to understand the context and user experiences that shaped our project.
