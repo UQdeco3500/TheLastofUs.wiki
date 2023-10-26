@@ -12,19 +12,21 @@ By carrying out a thorough survey, we were able to broaden our awareness of the 
 
 We came up with a number of different scenarios and storyboards so that the principles of the project could be represented graphically, ensuring it still aligns with our user values while identifying potential issues early.
 
-[Image 1]
+<img alt="StandUp 2 img 1" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/Design%20Process%20Wiki%20Image%203%20and%20Stand%20Up%202%20Wiki%201.jpeg">
 
 ### **3. Finalization of Design Requirements:** 
 
 We explained the criteria and features that would be included in our suggested design. We classified them according to the MoSCoW Matrix as "Must Haves," "Could Haves," "Should Haves," and "Won't Haves." Even though it was impossible to solve all of the concerns raised by users in the preliminary research, we made a deliberate attempt to address as many of their issues as we could.
 
-[Image 2]
+<img alt="Standup2 img 2" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/Design%20Process%20Wiki%20Image%201%20and%20Stand%20Up%202%20Wiki%20Image%202.jpeg">
 
 ### **4. Prototypes:** 
 
 At this stage, one of the primary focuses was on making progress toward medium and high-fidelity prototypes. In addition to this, we focused on improving the interaction flow that was contained within the prototype. An early working prototype of the companion app was developed, and it includes basic features like registration, scanning and suggestions for outfits based on the occasion.
 
-[Image 3]
+<img alt="Standup2 img 3" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/Stand%20Up%202%20Wiki%20Image%203.jpeg">
+
+<img alt="Standup2 img 3" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/Stand%20Up%202%20Wiki%20Image%204.jpeg">
 
 ### **5. Documentation:** 
 
