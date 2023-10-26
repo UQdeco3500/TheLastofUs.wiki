@@ -34,7 +34,16 @@ In addition, an **insightful piece written by Peckham (2019)** discussed LG's sm
 ## Prototype
 Our concepts were graphically communicated through the development of low-fidelity prototypes at this stage and diagrams of how our product might help users.
 
-[image]
+### Low Fidelity Prototype
+
+[Figma Link For Low Fidelity Prototype](https://www.figma.com/file/va2n3JslUELnLdiBbrcJax/SMC?type=design&node-id=1%3A2&mode=design&t=hhsRUrObwbK7N7lC-1)
+
+<img width="700" height="650" alt="low fidelity" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/Low%20fid.png">
+
+<img width="500" height="300" alt="low fidelity" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/WhatsApp%20Image%202023-10-26%20at%209.32.36%20PM.jpeg">
+<img width="500" height="300" alt="low fidelity" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/WhatsApp%20Image%202023-10-26%20at%209.32.37%20PM.jpeg">
+<img width="500" height="300" alt="low fidelity" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/WhatsApp%20Image%202023-10-26%20at%209.32.36%20PM%20(2).jpeg">
+<img width="500" height="300" alt="low fidelity" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/WhatsApp%20Image%202023-10-26%20at%209.32.36%20PM%20(1).jpeg">
 
 
 ## The Next Steps in the Process
