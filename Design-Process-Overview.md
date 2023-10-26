@@ -32,12 +32,12 @@ Link to early Design Interview Transcript/insight:
 
 ### Ideation, Pivot, and Doing Contextual Enquiry Again:
 User and Tutor Feedback: Realized challenges with wardrobe integration – issues like laundry days affecting outfit recommendations, and potential high costs deterring users.
-Revised Direction: Pivoted to designing the mirror for in-store use. Users can virtually try on outfits without the physical hassle, and stores can showcase their collections more interactively.
+Revised Direction: Pivoted to designing the mirror for in-store use. Users can potentially virtually try on outfits in our next updates without the physical hassle, and stores can showcase their collections more interactively.
 
 [Link to wiki Contextual Inquiry](https://github.com/UQdeco3500/TheLastofUs/wiki/Contextual-Inquiry)
 
 ### Design and Prototyping:
-Feature Mapping: Created a comprehensive structure of the companion app, encompassing features like the Brand Page, Community Integration, Virtual Try-Ons, etc.
+Feature Mapping: Created a comprehensive structure of the companion app, encompassing features like the Brand Page, Community Integration etc.
 Iterative Design: Multiple prototypes were designed, tested, and refined to ensure maximum usability and user satisfaction.
 
 
