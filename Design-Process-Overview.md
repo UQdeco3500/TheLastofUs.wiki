@@ -75,10 +75,19 @@ Our commitment to user-centric design and ongoing improvement is exemplified by 
 
 
 ### References
-- https://stock.adobe.com/au/templates/tri-fold-brochure-layout/543301887
-- https://unsplash.com/photos/woman-in-black-and-white-stripe-long-sleeve-dress-b9BnOe42Tak
-- https://unsplash.com/photos/a-woman-sitting-on-a-wall-in-front-of-a-mirror-uND_3-XiDvU
-- https://unsplash.com/photos/woman-standing-selecting-clothes-knKm7u_7Ihw
-- https://unsplash.com/photos/a-woman-looking-at-her-reflection-in-a-mirror-mlZ63dzMMgU
+-Davis, J. (2023). Poster : Tradeshow for [DECO7180] Design Computing Studio 1 - Interactive Technology. Semester 2. [Unpublished Paper]. Master of Interaction Design, University of Queensland.
+
+-OpenAI. (2023). ChatGPT (Sep 25 version) [Large language model]. https://chat.openai.com/
+
+-Tri-fold brochure layout stock template. Adobe Stock. (n.d.). https://stock.adobe.com/au/templates/tri-fold-brochure-layout/543301887
+
+-Chouette, L. (2020, March 6). Photo by Laura Chouette on unsplash. Woman in black and white stripe long sleeve dress photo – Free London Image on Unsplash. https://unsplash.com/photos/woman-in-black-and-white-stripe-long-sleeve-dress-b9BnOe42Tak
+
+-A, P. (2023, April 29). Photo by Prithiviraj A on unsplash. A woman sitting on a wall in front of a mirror photo – Free Colourful Image on Unsplash. https://unsplash.com/photos/a-woman-sitting-on-a-wall-in-front-of-a-mirror-uND_3-XiDvU
+
+-Morin, C. (2018, May 5). Photo by cam morin on unsplash. Woman standing selecting clothes photo – Free Fashion Image on Unsplash. https://unsplash.com/photos/woman-standing-selecting-clothes-knKm7u_7Ihw
+
+-Unsplash. (n.d.). Beautiful free images & pictures. https://unsplash.com/
+
 
 
