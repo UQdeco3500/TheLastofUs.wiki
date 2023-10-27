@@ -67,7 +67,9 @@ Our commitment to user-centric design and ongoing improvement is exemplified by 
 * **User Testing and Evaluation:** Manvi and Aryaman collaborated to conduct user testing and evaluation, ensuring the project's alignment with user needs and expectations.
 
 
-
+### Tradeshow
+ <img width="350px" height="200px" alt="Exhibition" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/WhatsApp%20Image%202023-10-25%20at%206.37.37%20PM.jpeg">
+<img width="350px" height="200px" alt="Exhibition" src="https://github.com/UQdeco3500/TheLastofUs/blob/master/Application/lib/assets/GithubWikiPics/WhatsApp%20Image%202023-10-25%20at%206.37.38%20PM.jpeg">
 
 
 
